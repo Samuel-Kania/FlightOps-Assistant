@@ -1,0 +1,6 @@
+{
+  "name": "FlightOps Assistant",
+  "description": "Flight operations planning and dispatch preparation assistant with route mapping, fuel calculation, live aviation weather, and PDF flight plan generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
