@@ -1,4 +1,4 @@
-                                                                    FLIGHT OPS ASSISTANT
+FLIGHT OPS ASSISTANT
                                                                     
 An AI-powered Flight Operations Assistant designed to simplify flight planning and dispatch operations through automated calculations and AI-assisted insights.
 
